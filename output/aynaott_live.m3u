@@ -1,5 +1,5 @@
 #EXTM3U
-# Generated: 2026-12-27 03:35:43 UTC
+# Generated: 2026-12-27 12:23:36 UTC
 # Developer: Kobir Shah
 # Source: https://github.com/MohammadKobirShah/aynaott-m3u
 # Total Channels: 235
@@ -278,7 +278,7 @@ https://tvsen3.aynaott.com/Ah3tLAfA/index.m3u8
 https://tvsen7.aynaott.com/espn/index.m3u8
 
 #EXTINF:-1 tvg-id="019de785-395b-7132-9cc9-b3571e766644" tvg-name="ETV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_0b5269c6ae6e8c382e43c2be02789c60_playmist_etv_400x400.jpg" group-title="Channels, Bangla",ETV [PAID]
-https://tvsen6.aynaott.com/y4mEVZNAAGbbZX/index.m3u8
+https://tvsen6.aynaott.com/y4mEVZNAAGb/index.m3u8
 
 #EXTINF:-1 tvg-id="019de785-3941-7ff1-a7e5-67c5887e9142" tvg-name="Ekattor TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_d5ddbbec6b7919b1003233819616e19b_playmist_ekattor_tv_400x400.jpg" group-title="News, Channels, Bangla",Ekattor TV [PAID]
 https://tvsen6.aynaott.com/EWDrV5QskaAdf/index.m3u8
@@ -296,7 +296,7 @@ https://live-bangla.akamaized.net/liveabr/playlist.m3u8
 https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8
 
 #EXTINF:-1 tvg-id="019de785-3bc7-7ba1-b72d-13662809fa0b" tvg-name="FX TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_aac39f78c7d0e3df940fda4299217e86_playmist_fx_tv400x400.jpg" group-title="English, Channels, News",FX TV [PAID]
-https://tvsen3.aynaott.com/jTqkTE8W/index.m3u8
+https://tvsen7.aynaott.com/fx/index.m3u8
 
 #EXTINF:-1 tvg-id="019de785-3a22-7b68-b8af-67fe79a563f0" tvg-name="Family JR" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_5a86cf863e55540bcff12372d6c5909b_playmist_family_jr_400x400.jpg" group-title="Kids, Channels",Family JR [PAID]
 https://tvsen3.aynaott.com/25FZdZrX/index.m3u8
@@ -395,7 +395,7 @@ https://live.presstv.ir/hls/presstv_5_482/index.m3u8
 https://tvsen1.aynaott.com/bB3A5dyq/index.m3u8
 
 #EXTINF:-1 tvg-id="019de785-3945-77dc-81be-262720b600b9" tvg-name="Jamuna TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_4be60fcb499d59949c222f746ece58f4_playmist_jamuna_tv_400x400.jpg" group-title="News, Channels, Bangla",Jamuna TV [PAID]
-https://tvsen6.aynaott.com/KGdZEdA7qzsdtjAd/index.m3u8
+https://tvsen6.aynaott.com/KGdZEdA7qzsdtj/index.m3u8
 
 #EXTINF:-1 tvg-id="019de785-39f1-7e14-93de-7debf3a4fc03" tvg-name="KTV Sport Plus" tvg-logo="https://s3.aynaott.com/storage/44c0d062e5dda8b8a4f2e9933165cd91" group-title="Channels, Sports",KTV Sport Plus
 https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
@@ -410,7 +410,7 @@ https://tvsen6.aynaott.com/KidsPrangTV/index.m3u8
 http://origin5.mediacdn.ru/live/kidstv/index.m3u8
 
 #EXTINF:-1 tvg-id="019de785-3bd7-7f2e-bd91-7b0fca28970f" tvg-name="LAFF TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_4d77b602c1d8bbdb885ddc7e186d440e_playmist_laff_tv_400x400.jpg" group-title="Channels, English",LAFF TV [PAID]
-https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8
+https://tvsen7.aynaott.com/laff/index.m3u8
 
 #EXTINF:-1 tvg-id="019de785-3b96-7e36-93b7-96e323b3f0a0" tvg-name="LIFE TIME" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_31a018cec62068612c9dc5efa6b13856_playmist_life_time_400x400.jpg" group-title="News, Channels, English",LIFE TIME [PAID]
 https://tvsen7.aynaott.com/lifetime/index.m3u8
@@ -578,7 +578,7 @@ https://tvsen5.aynaott.com/skynews/index.m3u8
 https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8
 
 #EXTINF:-1 tvg-id="019de785-393f-770a-ab0d-525a2d2a00dc" tvg-name="Somoy TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-04-06/images_9ba1cf96ea84cab5ce889111a44e7981_playmist_somoy_news_tv400x400.jpg" group-title="News, Channels, Bangla",Somoy TV [PAID]
-https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8
+https://tvsen6.aynaott.com/4XcqdofghuAsds/index.m3u8
 
 #EXTINF:-1 tvg-id="019efa45-df9a-7792-8f7c-3ea7e9aae905" tvg-name="Sony AATH" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_6b500d2d4c6979f37f2854565a68bcf0_playmist_sony_aath_logowine.jpg" group-title="Channels, Indian Bangla",Sony AATH [PAID]
 https://live20.bozztv.com/giatvplayout7/giatv-209611/index.m3u8
@@ -596,7 +596,7 @@ https://tvsen7.aynaott.com/shagor-backup/index.m3u8
 https://owrcovcrpy.gpcdn.net/bpk-tv/1710/output/1701.m3u8
 
 #EXTINF:-1 tvg-id="019de785-3962-77a1-8f50-c541bb5a02c7" tvg-name="T Sports HD" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_8b38d691dfaf072e6c964dea814a44ba_playmist_t_sports_hd400x400.jpg" group-title="Football, Bangla, Channels, Cricket, Sports",T Sports HD [PAID]
-https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
+https://tvsen5.aynaott.com/TndtrtnASGfsdh/index.m3u8
 
 #EXTINF:-1 tvg-id="019efa45-e2e4-7850-80df-3f494edb3f78" tvg-name="TAQBEER" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/bd701c683948a2e3ab1ca46d9e5e0b76.jpg" group-title="Religious, Channels",TAQBEER [PAID]
 https://tvsen7.aynaott.com/takbeer/index.m3u8
