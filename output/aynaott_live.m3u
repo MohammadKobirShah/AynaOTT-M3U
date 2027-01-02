@@ -1,5 +1,5 @@
 #EXTM3U
-# Generated: 2027-01-02 04:10:48 UTC
+# Generated: 2027-01-02 12:49:53 UTC
 # Developer: Kobir Shah
 # Source: https://github.com/MohammadKobirShah/aynaott-m3u
 # Total Channels: 235
@@ -578,7 +578,7 @@ https://tvsen5.aynaott.com/skynews/index.m3u8
 https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8
 
 #EXTINF:-1 tvg-id="019de785-393f-770a-ab0d-525a2d2a00dc" tvg-name="Somoy TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-04-06/images_9ba1cf96ea84cab5ce889111a44e7981_playmist_somoy_news_tv400x400.jpg" group-title="News, Channels, Bangla",Somoy TV [PAID]
-https://tvsen6.aynaott.com/4XcyfrbtnRGhBNG/index.m3u8
+https://tvsen6.aynaott.com/4XcyfrbtnRGhSERGTVb/index.m3u8
 
 #EXTINF:-1 tvg-id="019efa45-df9a-7792-8f7c-3ea7e9aae905" tvg-name="Sony AATH" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_6b500d2d4c6979f37f2854565a68bcf0_playmist_sony_aath_logowine.jpg" group-title="Channels, Indian Bangla",Sony AATH [PAID]
 https://live20.bozztv.com/giatvplayout7/giatv-209611/index.m3u8
